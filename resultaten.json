@@ -78,5 +78,15 @@
     "gesprek": [],
     "onbewerkte_tekst": "Datum: 18-12-2026 | Tijd: 12:41:13\n\n[Het interview is door de bezoeker beëindigd met de stopknop.]",
     "analyse": null
+  },
+  {
+    "status": "Interview beëindigd door bezoeker (stopknop)",
+    "afgebroken_door_bezoeker": true,
+    "datum": "18-12-2026",
+    "tijd": "13:26:53",
+    "tijdstip": "2026-12-18T13:26:53",
+    "gesprek": [],
+    "onbewerkte_tekst": "Datum: 18-12-2026 | Tijd: 13:26:53\n\n[Het interview is door de bezoeker beëindigd met de stopknop.]",
+    "analyse": null
   }
 ]
