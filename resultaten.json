@@ -111,5 +111,28 @@
     ],
     "onbewerkte_tekst": "Datum: 18-12-2026 | Tijd: 13:34:11\n\nVraag: Welke locatie heeft u bezocht?\nAntwoord: Het museum\n\nVraag: Is dit uw eerste bezoek aan ons?\nAntwoord: Ja\n\nVraag: Hoe vond u het bezoek?\nAntwoord: Leuk\n\n[Het interview is door de bezoeker beëindigd met de stopknop.]",
     "analyse": null
+  },
+  {
+    "status": "Interview beëindigd door bezoeker (stopknop)",
+    "afgebroken_door_bezoeker": true,
+    "datum": "18-12-2026",
+    "tijd": "13:35:19",
+    "tijdstip": "2026-12-18T13:35:19",
+    "gesprek": [
+      {
+        "vraag": "Welke locatie heeft u bezocht?",
+        "antwoord": "Het museum"
+      },
+      {
+        "vraag": "Is dit uw eerste bezoek aan ons?",
+        "antwoord": "Ja"
+      },
+      {
+        "vraag": "Hoe vond u het bezoek?",
+        "antwoord": "Niet Leuk"
+      }
+    ],
+    "onbewerkte_tekst": "Datum: 18-12-2026 | Tijd: 13:35:19\n\nVraag: Welke locatie heeft u bezocht?\nAntwoord: Het museum\n\nVraag: Is dit uw eerste bezoek aan ons?\nAntwoord: Ja\n\nVraag: Hoe vond u het bezoek?\nAntwoord: Niet Leuk\n\n[Het interview is door de bezoeker beëindigd met de stopknop.]",
+    "analyse": null
   }
 ]
